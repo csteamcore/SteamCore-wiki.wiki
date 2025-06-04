@@ -1,6 +1,6 @@
-![](https://cdn.discordapp.com/attachments/1365625978482856039/1378756711481081866/Untitled_5.png?ex=683dc2c0&is=683c7140&hm=b79effe78bfeaaa4145779ef51284110a1a1a43bf992ebcb70afc3d71f9806b6&)
+![](https://cdn.discordapp.com/attachments/1365625978482856039/1378756724000952360/Untitled_7.png?ex=6841b743&is=684065c3&hm=d3e14b7a9cd608968a419ab59eb70729d3ff587088aff6ad62e7fae33240853a&)
 What is __SteamCore__? SteamCore is small company. The owner is __SteamC__ (csteamcore) and this guy is developing SteamCore. SteamCore is on two platforms - __GitHub and Discord__.
-![](https://cdn.discordapp.com/attachments/1365625978482856039/1378756724000952360/Untitled_7.png?ex=683dc2c3&is=683c7143&hm=48a356e2ebbe5cf0728901eebf66d9ffc2d638598968a1288119ff4a9e2c643e&)
+![](https://cdn.discordapp.com/attachments/1365625978482856039/1379908490696593569/Untitled_18.png?ex=6841f36d&is=6840a1ed&hm=28da4f627661ae90a47cf1a54652ac8db0484c5b1bd96eabc110f9b27142ff33&)
 
 More coming soon.
 
